@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400" role="img" aria-label="drawing of the grocery tote">
+  <rect width="500" height="400" fill="#fdfbf3"/>
+  <rect x="188" y="6" width="124" height="30" fill="#f1e0a3" opacity="0.9" transform="rotate(-2.5 250 21)"/>
+
+  <ellipse cx="250" cy="200" rx="138" ry="112" fill="#dcecc8" transform="rotate(-2 250 200)"/>
+
+  <g transform="rotate(1.2 250 210)" stroke="#26221f" stroke-width="5.5"
+     stroke-linejoin="round" stroke-linecap="round">
+    <path d="M202 156 q48 -92 96 0" fill="none"/>
+    <path d="M168 150 q82 -14 164 0 l14 128 q1 12 -11 12 h-170 q-12 0 -11 -12 z" fill="#f7eddb"/>
+    <path d="M170 168 q80 -12 160 0" fill="none" stroke-opacity="0.3" stroke-width="3"/>
+  </g>
+
+  <text x="250" y="240" font-family="Comic Sans MS, Comic Sans, cursive" font-size="21"
+        font-weight="700" fill="#26221f" text-anchor="middle"
+        transform="rotate(1.2 250 210)">foidian.drip</text>
+
+  <path d="M214 256 q36 12 72 0" fill="none" stroke="#ff8fab" stroke-width="5"
+        stroke-linecap="round" transform="rotate(1.2 250 210)"/>
+
+  <path d="M404 128 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 z"
+        fill="#fffdf7" stroke="#26221f" stroke-width="3" stroke-linejoin="round"/>
+
+  <text x="250" y="362" font-family="Comic Sans MS, Comic Sans, cursive" font-size="27"
+        fill="#26221f" text-anchor="middle" transform="rotate(-1.2 250 362)">grocery tote</text>
+</svg>

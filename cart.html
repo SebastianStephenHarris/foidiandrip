@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>your cart — foidian.drip</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="index.html">foidian.drip</a>
+    <nav>
+      <a href="index.html#shop">shop</a>
+      <a href="index.html#questions">questions</a>
+      <a href="index.html#about">about</a>
+      <a href="index.html#contact">contact</a>
+      <a href="cart.html" class="cart-link">cart (<span id="cartCount">0</span>)</a>
+    </nav>
+  </div>
+</header>
+
+<main class="cart-page">
+  <h1>your cart</h1>
+
+  <div id="cartFull" hidden>
+    <p class="shop-note">
+      this is what's in your cart right now. it's saved in this browser, so it
+      should still be here if you come back later.
+    </p>
+
+    <table class="cart-table">
+      <thead>
+        <tr>
+          <th>item</th>
+          <th class="qty-col">qty</th>
+          <th class="num">total</th>
+        </tr>
+      </thead>
+      <tbody id="cartRows"></tbody>
+      <tfoot>
+        <tr>
+          <td colspan="2">total (shipping included)</td>
+          <td class="num" id="cartTotal">$0</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <p class="cart-actions">
+      <button class="plain-btn" id="copyOrder">copy my order</button>
+      <span class="copy-msg" id="copyMsg" aria-live="polite"></span>
+    </p>
+
+    <p>
+      how to order: click "copy my order", then paste it into an email to
+      <a href="mailto:hello@foidian.drip">hello@foidian.drip</a> along with
+      your shipping address (and sizes for any shirts or hoodies). i'll write
+      back with a total and a way to pay. checkout on this site isn't set up
+      yet, sorry!
+    </p>
+    <p>
+      <a href="index.html#shop">&larr; keep shopping</a>
+    </p>
+  </div>
+
+  <div id="cartEmpty" hidden>
+    <img class="empty-doodle" src="assets/bag.svg" alt="drawing of an empty paper bag" />
+    <p>your cart is empty!</p>
+    <p><a href="index.html#shop">go pick something out &rarr;</a></p>
+  </div>
+</main>
+
+<footer>
+  <div class="fwrap">
+    <span class="flogo">foidian.drip</span>
+    <div class="fright">
+      <p>this site is run by one person, please be patient with me :)</p>
+      <p>last updated december 19, 2026</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

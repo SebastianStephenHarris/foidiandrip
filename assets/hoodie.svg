@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400" role="img" aria-label="drawing of the drip hoodie">
+  <rect width="500" height="400" fill="#fdfbf3"/>
+  <rect x="188" y="6" width="124" height="30" fill="#f1e0a3" opacity="0.9" transform="rotate(-2.5 250 21)"/>
+
+  <ellipse cx="250" cy="205" rx="142" ry="112" fill="#cfe0f7" transform="rotate(2 250 205)"/>
+
+  <g transform="rotate(-1 250 205)" stroke="#26221f" stroke-width="5.5"
+     stroke-linejoin="round" stroke-linecap="round">
+    <path d="M196 132 L148 162 L174 194 L197 178 L195 300 q55 10 110 0 L303 178 L326 194 L352 162 L304 132 Z"
+          fill="#9dc0ee"/>
+    <path d="M204 128 q46 -40 92 0 q6 18 -8 26 q-38 14 -76 0 q-14 -8 -8 -26 z" fill="#8fb4e6"/>
+    <path d="M212 252 h76 l10 40 q-48 12 -96 0 z" fill="#8fb4e6"/>
+    <rect x="226" y="198" width="48" height="24" rx="4" fill="#26221f"/>
+  </g>
+
+  <text x="250" y="216" font-family="Comic Sans MS, Comic Sans, cursive" font-size="13"
+        font-weight="700" fill="#fffdf7" text-anchor="middle"
+        transform="rotate(-1 250 205)">drip</text>
+
+  <path d="M234 158 v34 M266 158 v34" stroke="#fffdf7" stroke-width="6"
+        stroke-linecap="round" fill="none"/>
+  <circle cx="234" cy="196" r="4" fill="#fffdf7"/>
+  <circle cx="266" cy="196" r="4" fill="#fffdf7"/>
+
+  <path d="M410 110 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 z"
+        fill="#ffd166" stroke="#26221f" stroke-width="3" stroke-linejoin="round"/>
+
+  <text x="250" y="362" font-family="Comic Sans MS, Comic Sans, cursive" font-size="27"
+        fill="#26221f" text-anchor="middle" transform="rotate(-1.2 250 362)">drip hoodie</text>
+</svg>

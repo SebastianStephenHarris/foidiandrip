@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 360" width="500" height="360" role="img" aria-label="drawing of an empty paper bag">
+  <rect width="500" height="360" fill="#fdfbf3"/>
+  <rect x="188" y="6" width="124" height="30" fill="#f1e0a3" opacity="0.9" transform="rotate(-2.5 250 21)"/>
+
+  <ellipse cx="250" cy="176" rx="138" ry="104" fill="#fff1c9" transform="rotate(1.5 250 176)"/>
+
+  <g transform="rotate(-1 250 180)" stroke="#26221f" stroke-width="5.5"
+     stroke-linejoin="round" stroke-linecap="round">
+    <path d="M172 112 L186 250 q1 10 11 10 h106 q10 0 11 -10 L328 112 Z" fill="#f3dfb6"/>
+    <path d="M172 112 h156 l-7 24 q-71 10 -142 0 z" fill="#e6c98f"/>
+    <path d="M180 136 l-7 20 M320 136 l7 20" fill="none" stroke-opacity="0.4" stroke-width="3.5"/>
+
+    <circle cx="228" cy="186" r="5" fill="#26221f" stroke="none"/>
+    <circle cx="272" cy="186" r="5" fill="#26221f" stroke="none"/>
+    <path d="M236 212 q14 8 28 0" fill="none" stroke-width="4.5"/>
+  </g>
+
+  <path d="M96 150 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 z"
+        fill="#fffdf7" stroke="#26221f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M408 190 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4 z"
+        fill="#ffd166" stroke="#26221f" stroke-width="3" stroke-linejoin="round"/>
+
+  <text x="250" y="322" font-family="Comic Sans MS, Comic Sans, cursive" font-size="26"
+        fill="#26221f" text-anchor="middle" transform="rotate(-1.2 250 322)">nothing in here yet :(</text>
+</svg>

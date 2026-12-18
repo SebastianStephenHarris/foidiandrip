@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img" aria-label="foidian.drip banner">
+  <rect width="1000" height="240" fill="#ffdce3"/>
+
+  <!-- paint drips from the top edge -->
+  <g fill="#ff7fa3">
+    <rect x="68" y="0" width="16" height="40"/>
+    <circle cx="76" cy="46" r="13"/>
+    <circle cx="76" cy="64" r="6"/>
+
+    <rect x="122" y="0" width="12" height="18"/>
+    <circle cx="128" cy="23" r="9"/>
+    <circle cx="128" cy="36" r="4"/>
+
+    <rect x="845" y="0" width="14" height="34"/>
+    <circle cx="852" cy="39" r="10"/>
+    <circle cx="852" cy="52" r="5"/>
+
+    <rect x="928" y="0" width="24" height="52"/>
+    <circle cx="940" cy="58" r="16"/>
+    <circle cx="940" cy="80" r="8"/>
+  </g>
+
+  <!-- doodles -->
+  <g transform="translate(116 122) rotate(-6)" stroke="#26221f" stroke-linecap="round">
+    <circle r="36" fill="#fff7e0" stroke-width="4.5"/>
+    <circle cx="-12" cy="-8" r="4.5" fill="#26221f" stroke="none"/>
+    <circle cx="12" cy="-8" r="4.5" fill="#26221f" stroke="none"/>
+    <path d="M-14 8 q14 16 28 0" fill="none" stroke-width="4.5"/>
+  </g>
+
+  <g transform="translate(882 116) rotate(8) scale(1.35)" stroke-linejoin="round">
+    <path d="M0 16 C -22 -6 -32 -24 -16 -34 C -6 -40 0 -30 0 -22 C 0 -30 6 -40 16 -34 C 32 -24 22 -6 0 16 Z"
+          fill="#ff6b8a" stroke="#26221f" stroke-width="4"/>
+  </g>
+
+  <path d="M212 194 l6 13 13 6 -13 6 -6 13 -6 -13 -13 -6 13 -6 z"
+        fill="#fff7e0" stroke="#26221f" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M790 192 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5 z"
+        fill="#ffd166" stroke="#26221f" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M160 46 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4 z"
+        fill="#fff7e0" stroke="#26221f" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- title -->
+  <text x="500" y="128" font-family="Comic Sans MS, Comic Sans, cursive" font-size="98"
+        font-weight="700" fill="#26221f" text-anchor="middle"
+        transform="rotate(-1.2 500 100)">foidian.drip</text>
+
+  <path d="M318 152 q23 10 46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0 t46 0"
+        fill="none" stroke="#ff5c8a" stroke-width="6" stroke-linecap="round"
+        transform="rotate(-1 500 152)"/>
+
+  <text x="500" y="198" font-family="Comic Sans MS, Comic Sans, cursive" font-size="26"
+        fill="#3d3730" text-anchor="middle">small batch merch, made by one person :)</text>
+</svg>

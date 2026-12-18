@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>foidian.drip</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="bar">
+    <a class="logo" href="index.html">foidian.drip</a>
+    <nav>
+      <a href="#shop">shop</a>
+      <a href="#questions">questions</a>
+      <a href="#about">about</a>
+      <a href="#contact">contact</a>
+      <a href="cart.html" class="cart-link">cart (<span id="cartCount">0</span>)</a>
+    </nav>
+  </div>
+</header>
+
+<div class="banner">
+  <img src="assets/banner.svg" alt="foidian.drip banner" />
+</div>
+
+<main>
+
+  <section id="welcome">
+    <h1>hi, welcome to my shop!</h1>
+    <p>
+      foidian.drip is my little merch project. i draw the designs, print
+      everything in small batches, and pack the orders myself, usually at my
+      kitchen table.
+    </p>
+    <p>
+      right now there are six things for sale. i'm still working on getting
+      real photos taken, so for now the pictures on this page are just
+      drawings i made. sorry! the real stuff looks better, i promise.
+    </p>
+    <p class="updated">last updated: december 19, 2026</p>
+  </section>
+
+  <hr />
+
+  <section id="shop">
+    <h2>the shop</h2>
+    <p class="shop-note">
+      all prices include shipping in the us. i ship on tuesdays and fridays.
+      if something sells out, it might come back, or it might not.
+    </p>
+    <p id="cartMsg" aria-live="polite"></p>
+
+    <div class="products">
+
+      <div class="product">
+        <img src="assets/tee.svg" alt="drawing of the logo tee" />
+        <p class="pname">logo tee <span class="tag">new!</span></p>
+        <p class="pdesc">
+          the foidian.drip logo on a soft cream tee. it's a relaxed fit, so if
+          you're between sizes i'd go with the smaller one. sizes s to 3xl.
+        </p>
+        <button class="add plain-btn" data-id="tee">add to cart</button>
+      </div>
+
+      <div class="product">
+        <img src="assets/hoodie.svg" alt="drawing of the drip hoodie" />
+        <p class="pname">drip hoodie</p>
+        <p class="pdesc">
+          thick hoodie with the logo stitched on the chest. it's really warm
+          and it runs big on purpose. sizes s to 3xl.
+        </p>
+        <button class="add plain-btn" data-id="hoodie">add to cart</button>
+      </div>
+
+      <div class="product">
+        <img src="assets/cap.svg" alt="drawing of the low cap" />
+        <p class="pname">low cap</p>
+        <p class="pdesc">
+          washed cotton cap with the logo on the front. the strap in the back
+          adjusts, so one size fits most heads.
+        </p>
+        <button class="add plain-btn" data-id="cap">add to cart</button>
+      </div>
+
+      <div class="product">
+        <img src="assets/tote.svg" alt="drawing of the grocery tote" />
+        <p class="pname">grocery tote</p>
+        <p class="pdesc">
+          big canvas tote with the logo printed on the side. i use mine for
+          groceries and library books. it holds a lot more than it looks like
+          it would.
+        </p>
+        <button class="add plain-btn" data-id="tote">add to cart</button>
+      </div>
+
+      <div class="product">
+        <img src="assets/stickers.svg" alt="drawing of the sticker pack" />
+        <p class="pname">sticker pack <span class="tag">only a few left!</span></p>
+        <p class="pdesc">
+          five vinyl stickers of my doodles. they're waterproof, so they can go
+          on a water bottle or a laptop without peeling.
+        </p>
+        <button class="add plain-btn" data-id="stickers">add to cart</button>
+      </div>
+
+      <div class="product">
+        <img src="assets/poster.svg" alt="drawing of the poster print" />
+        <p class="pname">poster print</p>
+        <p class="pdesc">
+          an 18 x 24 inch poster on thick matte paper. it ships rolled up in a
+          tube so the corners don't get bent.
+        </p>
+        <button class="add plain-btn" data-id="poster">add to cart</button>
+      </div>
+
+    </div>
+  </section>
+
+  <hr />
+
+  <section id="questions">
+    <h2>questions</h2>
+    <dl class="faq">
+      <dt>how long does shipping take?</dt>
+      <dd>
+        i pack orders on tuesdays and fridays, so it's usually about a week
+        from when you order. if it's been longer than that, email me and i'll
+        check on it.
+      </dd>
+
+      <dt>what sizes do the shirts come in?</dt>
+      <dd>
+        s to 3xl in the tee and the hoodie. the tote and the cap are one size.
+      </dd>
+
+      <dt>do you ship outside the us?</dt>
+      <dd>
+        not right now, sorry! it's too expensive from my post office. if
+        you're in canada, email me and we can maybe work something out.
+      </dd>
+
+      <dt>can i return something?</dt>
+      <dd>
+        if it arrived damaged or i sent the wrong size, yes, email me and i'll
+        fix it. if you just changed your mind, email me anyway and we'll talk
+        about it.
+      </dd>
+
+      <dt>why is it called foidian.drip?</dt>
+      <dd>
+        honestly, i've been using foidian as a username since middle school
+        and the drip was a joke that stuck. now it's on a hoodie, so. here we
+        are.
+      </dd>
+    </dl>
+  </section>
+
+  <hr />
+
+  <section id="about">
+    <h2>about</h2>
+    <p>
+      foidian.drip is just me. i started making shirts for friends in 2025
+      because i thought it would be funny, and then a few people outside of my
+      friend group asked for one too.
+    </p>
+    <p>
+      everything is printed in small batches, so if you see something you
+      like, get it while it's here. when it's gone i usually only bring it
+      back if enough people ask.
+    </p>
+    <p>thanks for being here. it genuinely means a lot.</p>
+  </section>
+
+  <hr />
+
+  <section id="contact">
+    <h2>contact</h2>
+    <p>
+      email is the best way to reach me:
+      <a href="mailto:hello@foidian.drip">hello@foidian.drip</a>. i usually
+      reply within a day or two, but during a new drop it can take a little
+      longer.
+    </p>
+    <p>
+      to order, add what you want to your cart and open the
+      <a href="cart.html">cart page</a>. it has a button that copies your
+      order so you can paste it into an email to me. checkout isn't set up on
+      here yet, so i'll email you back with a total and a way to pay.
+    </p>
+    <p class="shop-note">
+      ps. if you're waiting on a reply, check your spam folder, sometimes my
+      emails end up there.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="fwrap">
+    <span class="flogo">foidian.drip</span>
+    <div class="fright">
+      <p>this site is run by one person, please be patient with me :)</p>
+      <p>last updated december 19, 2026</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

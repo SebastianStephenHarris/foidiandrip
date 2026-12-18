@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400" role="img" aria-label="drawing of the low cap">
+  <rect width="500" height="400" fill="#fdfbf3"/>
+  <rect x="188" y="6" width="124" height="30" fill="#f1e0a3" opacity="0.9" transform="rotate(-2.5 250 21)"/>
+
+  <ellipse cx="250" cy="200" rx="140" ry="105" fill="#ffe9a8" transform="rotate(-2 250 200)"/>
+
+  <g transform="rotate(-1 250 200)" stroke="#26221f" stroke-width="5.5"
+     stroke-linejoin="round" stroke-linecap="round">
+    <path d="M160 240 q0 -98 90 -98 q90 0 90 98 z" fill="#f6c94c"/>
+    <path d="M250 144 v94" fill="none" stroke-opacity="0.45" stroke-width="3.5"/>
+    <path d="M206 142 q-20 36 -12 96" fill="none" stroke-opacity="0.45" stroke-width="3.5"/>
+    <path d="M294 142 q20 36 12 96" fill="none" stroke-opacity="0.45" stroke-width="3.5"/>
+    <path d="M148 240 q102 42 204 0 q12 24 -10 34 q-92 26 -184 0 q-22 -10 -10 -34 z" fill="#eeb933"/>
+  </g>
+
+  <circle cx="250" cy="139" r="8" fill="#26221f"/>
+
+  <text x="250" y="222" font-family="Comic Sans MS, Comic Sans, cursive" font-size="20"
+        font-weight="700" fill="#26221f" text-anchor="middle"
+        transform="rotate(-1 250 200)">fd</text>
+
+  <path d="M96 168 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4 z"
+        fill="#fffdf7" stroke="#26221f" stroke-width="3" stroke-linejoin="round"/>
+
+  <text x="250" y="362" font-family="Comic Sans MS, Comic Sans, cursive" font-size="27"
+        fill="#26221f" text-anchor="middle" transform="rotate(-1.2 250 362)">low cap</text>
+</svg>
